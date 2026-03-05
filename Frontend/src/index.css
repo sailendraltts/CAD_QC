@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global xlsx table styles — shared across all pages */
+.xlsx-table {
+  border-collapse: collapse;
+  font-size: 0.75rem;
+  table-layout: auto;
+  overflow-x: auto;
+  display: block;
+  width: 100%;
+  background-color: #fff;
+}
+.xlsx-table th,
+.xlsx-table td {
+  border: 1px solid #d1d5db;
+  padding: 6px 10px;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+}
+.xlsx-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.xlsx-table tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+.xlsx-table tbody tr:hover {
+  background-color: #e5e7eb;
+}

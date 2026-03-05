@@ -1,0 +1,24 @@
+# Docker will NOT copy these into the build context
+
+# Dependencies (Docker installs fresh with npm ci)
+node_modules/
+
+# Build output (Docker builds fresh with npm run build)
+dist/
+
+# Git history
+.git/
+.gitignore
+
+# Secrets
+.env
+.env.local
+
+# Docs & logs
+README.md
+*.log
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
